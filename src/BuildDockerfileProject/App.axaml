@@ -1,0 +1,15 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:converters="using:BuildDockerfileProject.Converters"
+             x:Class="BuildDockerfileProject.App"
+             RequestedThemeVariant="Default">
+
+    <Application.Resources>
+        <converters:BoolToWebTypeConverter x:Key="BoolToWebTypeConverter"/>
+        <converters:BoolToColorConverter x:Key="BoolToColorConverter"/>
+    </Application.Resources>
+
+    <Application.Styles>
+        <FluentTheme />
+    </Application.Styles>
+</Application>
